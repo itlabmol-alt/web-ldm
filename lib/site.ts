@@ -67,14 +67,14 @@ export const navPrincipal = [
 /**
  * Banner principal (hero) de portada.
  *
- * `imagen` es un placeholder de las fotos ya existentes en el sitio —
- * reemplazar por una foto propia de equipamiento de biología molecular
- * (termociclador, secuenciador, etc.) apenas esté disponible.
+ * `imagen`: secuenciador NextSeq 500. Fuente de baja resolución
+ * (650×365) — reemplazar por una versión de mayor calidad cuando esté
+ * disponible, se nota el escalado en pantallas grandes.
  */
 export const heroBanner = {
   titulo: 'A la vanguardia tecnológica de todo el continente',
   cta: 'Conocé nuestra tecnología',
-  imagen: '/destacados/biopsia-liquida.jpg',
+  imagen: '/hero/nextseq-500.jpg',
 } as const
 
 /** Prestaciones destacadas en el hero, con imagen ilustrativa. */
